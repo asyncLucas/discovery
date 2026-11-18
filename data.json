@@ -436,6 +436,11 @@
               "label": "ProtonVPN",
               "url": "https://proton.me/vpn",
               "description": "Privacy-focused VPN service"
+            },
+            {
+              "label": "OWASP Cheat Sheet",
+              "url": "https://cheatsheetseries.owasp.org/",
+              "description": "OWASP security cheat sheets and best practices"
             }
           ]
         },
@@ -502,6 +507,11 @@
               "label": "Using Groq Llama 3 Locally",
               "url": "https://www.kdnuggets.com/using-groq-llama-3-70b-locally-step-by-step-guide",
               "description": "Guide to running Llama 3 with Groq"
+            },
+            {
+              "label": "A Biblioteca do Claude",
+              "url": "https://brunasantanna.com/biblioteca",
+              "description": "Portuguese-language library of guides, prompts, and resources for mastering Claude AI"
             }
           ]
         },
@@ -795,6 +805,21 @@
               "label": "Side Hustle with ChatGPT",
               "url": "https://www.forbes.com/sites/rachelwells/2025/06/30/5-chatgpt-prompts-to-launch-a-5000month-side-hustle/",
               "description": "ChatGPT prompts for side income"
+            }
+          ]
+        },
+        {
+          "name": "Gaming",
+          "links": [
+            {
+              "label": "NFS Underground 2 Revived",
+              "url": "https://nfsu2.xyz/",
+              "description": "Browser port of Need for Speed: Underground 2 using WebAssembly and WebGPU with multiplayer support"
+            },
+            {
+              "label": "NFS Most Wanted Online",
+              "url": "https://nfsmwo.com/en-gb",
+              "description": "Multiplayer conversion of Need for Speed: Most Wanted (2005) with online races, freeroam, and leaderboards"
             }
           ]
         }
