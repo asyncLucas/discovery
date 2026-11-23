@@ -889,6 +889,24 @@
               "url": "https://flowbite-admin-dashboard.vercel.app/",
               "description": "Tailwind CSS admin dashboard components",
               "tags": ["css", "frontend", "free", "open source", "design"]
+            },
+            {
+              "label": "draw.io",
+              "url": "https://app.diagrams.net/",
+              "description": "Free online diagramming tool for flowcharts, UML, network diagrams, and more",
+              "tags": ["tool", "free", "design", "diagrams", "open source"]
+            },
+            {
+              "label": "Excalidraw",
+              "url": "https://excalidraw.com/",
+              "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
+              "tags": ["tool", "free", "design", "diagrams", "open source"]
+            },
+            {
+              "label": "Figma",
+              "url": "https://www.figma.com/",
+              "description": "Collaborative interface design and prototyping tool",
+              "tags": ["tool", "free", "design", "prototyping", "frontend"]
             }
           ]
         }
