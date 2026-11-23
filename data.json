@@ -540,6 +540,30 @@
               "url": "https://surge.sh/",
               "description": "Simple static web publishing via CLI",
               "tags": ["hosting", "free", "frontend", "tool", "beginner"]
+            },
+            {
+              "label": "Dokploy",
+              "url": "https://dokploy.com/",
+              "description": "Open-source self-hosted PaaS alternative to Vercel, Netlify, and Heroku",
+              "tags": ["hosting", "free", "self-hosted", "open source", "docker"]
+            },
+            {
+              "label": "Portainer",
+              "url": "https://www.portainer.io/",
+              "description": "Container management platform for Docker and Kubernetes environments",
+              "tags": ["devops", "free", "self-hosted", "docker", "open source"]
+            },
+            {
+              "label": "Coolify",
+              "url": "https://coolify.io/",
+              "description": "Open-source self-hostable alternative to Heroku, Netlify, and Vercel",
+              "tags": ["hosting", "free", "self-hosted", "open source", "docker"]
+            },
+            {
+              "label": "Caprover",
+              "url": "https://caprover.com/",
+              "description": "Free and open-source PaaS for deploying apps with Docker",
+              "tags": ["hosting", "free", "self-hosted", "open source", "docker"]
             }
           ]
         }
