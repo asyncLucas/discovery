@@ -22,9 +22,60 @@
         width: 100vw;
         height: 100vh;
       }
+
+      #filter-bar {
+        position: fixed;
+        top: 16px;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 10;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      #filter-input {
+        background: rgba(30, 41, 59, 0.7);
+        border: 1px solid rgba(71, 85, 105, 0.5);
+        border-radius: 8px;
+        padding: 8px 14px;
+        color: #e2e8f0;
+        font-size: 14px;
+        font-family: inherit;
+        width: 240px;
+        outline: none;
+        backdrop-filter: blur(8px);
+        transition: border-color 0.2s, width 0.2s, background 0.2s;
+      }
+
+      #filter-input::placeholder {
+        color: #64748b;
+      }
+
+      #filter-input:focus {
+        border-color: #38bdf8;
+        background: rgba(30, 41, 59, 0.9);
+        width: 320px;
+      }
+
+      #filter-count {
+        font-size: 12px;
+        color: #64748b;
+        white-space: nowrap;
+        opacity: 0;
+        transition: opacity 0.2s;
+      }
+
+      #filter-count.visible {
+        opacity: 1;
+      }
     </style>
   </head>
   <body>
+    <div id="filter-bar">
+      <input id="filter-input" type="text" placeholder="Filter resources..." />
+      <span id="filter-count"></span>
+    </div>
     <div id="chart"></div>
 
     <script src="data.js"></script>

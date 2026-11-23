@@ -1,4 +1,5 @@
 const chart = echarts.init(document.getElementById('chart'));
+let fullData = null;
 
 fetch('./data.json')
   .then((res) => {
@@ -8,6 +9,7 @@ fetch('./data.json')
     return res.json();
   })
   .then((treeData) => {
+    fullData = treeData;
     const transformedData = transformLinks(treeData);
     initChart(transformedData);
   })
@@ -28,6 +30,7 @@ function transformLinks(node) {
       name: link.label,
       url: link.url,
       description: link.description,
+      tags: link.tags || [],
     }));
   }
 
@@ -48,16 +51,60 @@ function transformLinks(node) {
   return newNode;
 }
 
+function filterTree(node, query) {
+  const q = query.toLowerCase();
+
+  // Check if this node itself matches
+  const nameMatch = node.name && node.name.toLowerCase().includes(q);
+  const descMatch =
+    node.description && node.description.toLowerCase().includes(q);
+  const tagMatch =
+    node.tags &&
+    Array.isArray(node.tags) &&
+    node.tags.some((t) => t.toLowerCase().includes(q));
+  const selfMatch = nameMatch || descMatch || tagMatch;
+
+  // Leaf node (link) — return it only if it matches
+  if (!node.children || node.children.length === 0) {
+    return selfMatch ? { ...node } : null;
+  }
+
+  // Branch node — filter children recursively
+  const filteredChildren = node.children
+    .map((child) => filterTree(child, query))
+    .filter(Boolean);
+
+  // Keep branch if it has matching children or matches itself
+  if (filteredChildren.length > 0 || selfMatch) {
+    return {
+      ...node,
+      children: filteredChildren.length > 0 ? filteredChildren : node.children,
+    };
+  }
+
+  return null;
+}
+
+function countLeaves(node) {
+  if (!node.children || node.children.length === 0) {
+    return node.url ? 1 : 0;
+  }
+  return node.children.reduce((sum, child) => sum + countLeaves(child), 0);
+}
+
 function initChart(data) {
   const option = {
     tooltip: {
       trigger: 'item',
       triggerOn: 'mousemove',
       formatter: (params) => {
-        const { url, description } = params.data || {};
+        const { url, description, tags } = params.data || {};
         let tooltip = params.name;
         if (description) {
           tooltip += `<br/><span style="color:#94a3b8; font-size:12px">${description}</span>`;
+        }
+        if (tags && tags.length > 0) {
+          tooltip += `<br/><span style="color:#64748b; font-size:11px">${tags.join(' · ')}</span>`;
         }
         if (url) {
           tooltip +=
@@ -82,7 +129,14 @@ function initChart(data) {
           position: 'left',
           verticalAlign: 'middle',
           align: 'right',
-          fontSize: 14,
+          fontSize: 15,
+          fontWeight: 600,
+          fontFamily: 'system-ui, -apple-system, BlinkMacSystemFont, sans-serif',
+          color: '#f1f5f9',
+          textBorderColor: 'rgba(15, 23, 42, 0.8)',
+          textBorderWidth: 2,
+          textShadowColor: 'rgba(0, 0, 0, 0.5)',
+          textShadowBlur: 4,
           formatter: (params) =>
             params.data.url ? `🔗 ${params.name}` : params.name,
         },
@@ -104,6 +158,48 @@ function initChart(data) {
       window.open(url, '_blank');
     }
   });
+}
+
+// Filter logic
+const filterInput = document.getElementById('filter-input');
+const filterCount = document.getElementById('filter-count');
+let debounceTimer = null;
+
+filterInput.addEventListener('input', () => {
+  clearTimeout(debounceTimer);
+  debounceTimer = setTimeout(() => {
+    applyFilter(filterInput.value.trim());
+  }, 250);
+});
+
+function applyFilter(query) {
+  if (!fullData) return;
+
+  const transformed = transformLinks(fullData);
+
+  if (!query) {
+    chart.setOption({ series: [{ data: [transformed], initialTreeDepth: 2 }] });
+    filterCount.classList.remove('visible');
+    filterCount.textContent = '';
+    return;
+  }
+
+  const filtered = filterTree(transformed, query);
+
+  if (!filtered) {
+    chart.setOption({
+      series: [{ data: [{ name: 'No results', children: [] }], initialTreeDepth: -1 }],
+    });
+    filterCount.textContent = '0 results';
+    filterCount.classList.add('visible');
+    return;
+  }
+
+  const count = countLeaves(filtered);
+  filterCount.textContent = `${count} result${count !== 1 ? 's' : ''}`;
+  filterCount.classList.add('visible');
+
+  chart.setOption({ series: [{ data: [filtered], initialTreeDepth: -1 }] });
 }
 
 // Responsivo

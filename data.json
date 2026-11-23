@@ -15,62 +15,74 @@
                 {
                   "label": "freeCodeCamp",
                   "url": "https://www.freecodecamp.org/",
-                  "description": "Learn to code for free with interactive tutorials"
+                  "description": "Learn to code for free with interactive tutorials",
+                  "tags": ["free", "course", "interactive", "beginner", "javascript", "full-stack"]
                 },
                 {
                   "label": "Codecademy",
                   "url": "http://www.codecademy.com/",
-                  "description": "Interactive coding lessons and courses"
+                  "description": "Interactive coding lessons and courses",
+                  "tags": ["course", "interactive", "beginner", "python", "javascript"]
                 },
                 {
                   "label": "GeeksForGeeks",
                   "url": "https://www.geeksforgeeks.org/",
-                  "description": "Computer science tutorials and practice problems"
+                  "description": "Computer science tutorials and practice problems",
+                  "tags": ["tutorial", "interview", "algorithms", "beginner", "advanced"]
                 },
                 {
                   "label": "Exercism",
                   "url": "https://exercism.org/",
-                  "description": "Code practice and mentorship"
+                  "description": "Code practice and mentorship",
+                  "tags": ["free", "interactive", "practice", "mentorship", "open source"]
                 },
                 {
                   "label": "Codewars",
                   "url": "https://www.codewars.com/",
-                  "description": "Challenge yourself with coding katas"
+                  "description": "Challenge yourself with coding katas",
+                  "tags": ["free", "interactive", "practice", "algorithms", "interview"]
                 },
                 {
                   "label": "Khan Academy",
                   "url": "https://pt.khanacademy.org/",
-                  "description": "Free educational platform with programming courses"
+                  "description": "Free educational platform with programming courses",
+                  "tags": ["free", "course", "beginner", "portuguese", "interactive"]
                 },
                 {
                   "label": "Code.org",
                   "url": "http://studio.code.org/",
-                  "description": "Learn computer science fundamentals"
+                  "description": "Learn computer science fundamentals",
+                  "tags": ["free", "beginner", "course", "interactive"]
                 },
                 {
                   "label": "edX",
                   "url": "https://www.edx.org/",
-                  "description": "Free online courses from world's best universities"
+                  "description": "Free online courses from world's best universities",
+                  "tags": ["free", "course", "advanced", "university"]
                 },
                 {
                   "label": "Udemy",
                   "url": "https://www.udemy.com/",
-                  "description": "Online courses on programming and technology"
+                  "description": "Online courses on programming and technology",
+                  "tags": ["paid", "course", "beginner", "advanced", "video"]
                 },
                 {
                   "label": "Veduca",
                   "url": "http://www.veduca.com.br/cursos/gratuitos",
-                  "description": "Free online courses in Portuguese"
+                  "description": "Free online courses in Portuguese",
+                  "tags": ["free", "course", "portuguese", "brazilian", "beginner"]
                 },
                 {
                   "label": "Boot.dev",
                   "url": "https://www.boot.dev/tracks/backend",
-                  "description": "Backend development learning track"
+                  "description": "Backend development learning track",
+                  "tags": ["course", "backend", "python", "javascript", "beginner"]
                 },
                 {
                   "label": "StudyFetch",
                   "url": "https://www.studyfetch.com/",
-                  "description": "AI-powered learning platform"
+                  "description": "AI-powered learning platform",
+                  "tags": ["ai", "course", "tool", "interactive"]
                 }
               ]
             },
@@ -80,22 +92,26 @@
                 {
                   "label": "Learn Python",
                   "url": "https://www.learnpython.org/",
-                  "description": "Interactive Python tutorials"
+                  "description": "Interactive Python tutorials",
+                  "tags": ["free", "python", "beginner", "interactive", "tutorial"]
                 },
                 {
                   "label": "JavaScript.info",
                   "url": "https://javascript.info/",
-                  "description": "Comprehensive JavaScript guide"
+                  "description": "Comprehensive JavaScript guide",
+                  "tags": ["free", "javascript", "tutorial", "beginner", "advanced"]
                 },
                 {
                   "label": "Learn C#",
                   "url": "https://learncs.org/",
-                  "description": "Interactive C# tutorials"
+                  "description": "Interactive C# tutorials",
+                  "tags": ["free", "dotnet", "beginner", "interactive", "tutorial"]
                 },
                 {
                   "label": "Rustlings",
                   "url": "https://github.com/rust-lang/rustlings",
-                  "description": "Rust language exercises"
+                  "description": "Rust language exercises",
+                  "tags": ["free", "rust", "beginner", "open source", "interactive"]
                 }
               ]
             },
@@ -105,27 +121,32 @@
                 {
                   "label": "Rocketseat",
                   "url": "https://app.rocketseat.com.br/",
-                  "description": "Brazilian platform for modern web development"
+                  "description": "Brazilian platform for modern web development",
+                  "tags": ["brazilian", "portuguese", "course", "javascript", "full-stack"]
                 },
                 {
                   "label": "Digital Innovation One",
                   "url": "https://web.digitalinnovation.one/home",
-                  "description": "Free tech courses in Portuguese"
+                  "description": "Free tech courses in Portuguese",
+                  "tags": ["free", "brazilian", "portuguese", "course", "beginner"]
                 },
                 {
                   "label": "desenvolvedor.io",
                   "url": "https://desenvolvedor.io/",
-                  "description": "Brazilian programming courses and tutorials"
+                  "description": "Brazilian programming courses and tutorials",
+                  "tags": ["brazilian", "portuguese", "course", "dotnet", "paid"]
                 },
                 {
                   "label": "balta.io",
                   "url": "https://balta.io/",
-                  "description": "Brazilian tech education platform"
+                  "description": "Brazilian tech education platform",
+                  "tags": ["brazilian", "portuguese", "course", "dotnet", "paid"]
                 },
                 {
                   "label": "IGTI",
                   "url": "https://online.igti.com.br/",
-                  "description": "Brazilian institute of tech and innovation"
+                  "description": "Brazilian institute of tech and innovation",
+                  "tags": ["brazilian", "portuguese", "course", "paid", "advanced"]
                 }
               ]
             },
@@ -135,32 +156,38 @@
                 {
                   "label": "System Design Interview",
                   "url": "https://www.amazon.es/dp/1736049119/ref=cm_sw_r_as_gl_api_gl_i_FKW3YAZC5C8174D5JVHG?linkCode=ml1&tag=1687886076-21",
-                  "description": "An Insider's Guide: Volume 2, A comprehensive guide to system design interviews"
+                  "description": "An Insider's Guide: Volume 2, A comprehensive guide to system design interviews",
+                  "tags": ["book", "paid", "interview", "advanced", "system design"]
                 },
                 {
                   "label": "Angular Projects",
                   "url": "https://www.amazon.es/dp/1803239115/ref=cm_sw_r_as_gl_api_gl_i_FPJPCJNFSAGM2KHY8Y9Y?linkCode=ml1&tag=1687886076-21",
-                  "description": "Build modern web apps in Angular 16 with 10 different projects and cutting-edge technologies. Learn Angular by building real-world projects"
+                  "description": "Build modern web apps in Angular 16 with 10 different projects and cutting-edge technologies. Learn Angular by building real-world projects",
+                  "tags": ["book", "paid", "angular", "frontend", "advanced"]
                 },
                 {
                   "label": "Clean Architecture",
                   "url": "https://www.amazon.es/dp/0134494164/ref=cm_sw_r_as_gl_api_gl_i_5KH58N09SPHD7FS7B7WR?linkCode=ml1&tag=1687886076-21",
-                  "description": "A Craftsman's Guide to Software Structure and Design. Guide to software architecture principles"
+                  "description": "A Craftsman's Guide to Software Structure and Design. Guide to software architecture principles",
+                  "tags": ["book", "paid", "advanced", "backend", "architecture"]
                 },
                 {
                   "label": "Clean Code",
                   "url": "https://www.amazon.es/dp/0132350882/ref=cm_sw_r_as_gl_api_gl_i_PFRM2RMGQY17DJYBCNTM?linkCode=ml1&tag=1687886076-21",
-                  "description": "A Handbook of Agile Software Craftsmanship. Best practices for writing clean code"
+                  "description": "A Handbook of Agile Software Craftsmanship. Best practices for writing clean code",
+                  "tags": ["book", "paid", "advanced", "best-practices", "architecture"]
                 },
                 {
                   "label": "Implementing Domain-Driven Design",
                   "url": "https://www.amazon.es/dp/0321834577/ref=cm_sw_r_as_gl_api_gl_i_3P26HX4E2QW5HXFX4V66?linkCode=ml1&tag=1687886076-21",
-                  "description": "Practical guide to implementing DDD"
+                  "description": "Practical guide to implementing DDD",
+                  "tags": ["book", "paid", "advanced", "architecture", "backend"]
                 },
                 {
                   "label": "Domain-Driven Design",
                   "url": "https://www.amazon.es/dp/0321125215/ref=cm_sw_r_as_gl_api_gl_i_HZY441HXTDRKH5FPKA6K?linkCode=ml1&tag=1687886076-21",
-                  "description": "Tackling Complexity in the Heart of Software. Foundational concepts of domain-driven design"
+                  "description": "Tackling Complexity in the Heart of Software. Foundational concepts of domain-driven design",
+                  "tags": ["book", "paid", "advanced", "architecture", "backend"]
                 }
               ]
             },
@@ -173,32 +200,38 @@
                     {
                       "label": "Docs",
                       "url": "https://angular.dev",
-                      "description": "Official Angular documentation"
+                      "description": "Official Angular documentation",
+                      "tags": ["angular", "frontend", "documentation", "free"]
                     },
                     {
                       "label": "University",
                       "url": "https://blog.angular-university.io/",
-                      "description": "In-depth Angular tutorials and courses"
+                      "description": "In-depth Angular tutorials and courses",
+                      "tags": ["angular", "frontend", "tutorial", "advanced", "course"]
                     },
                     {
                       "label": "Update Guide",
                       "url": "https://update.angular.io/",
-                      "description": "Guide for updating Angular versions"
+                      "description": "Guide for updating Angular versions",
+                      "tags": ["angular", "frontend", "tool", "free"]
                     },
                     {
                       "label": "Material",
                       "url": "https://material.angular.io/",
-                      "description": "Material Design components for Angular"
+                      "description": "Material Design components for Angular",
+                      "tags": ["angular", "frontend", "css", "design", "free"]
                     },
                     {
                       "label": "SoloLearn Course",
                       "url": "https://www.sololearn.com/en/learn/courses/angular-developer",
-                      "description": "Interactive Angular learning course"
+                      "description": "Interactive Angular learning course",
+                      "tags": ["angular", "frontend", "course", "interactive", "beginner"]
                     },
                     {
                       "label": "ShipAngular",
                       "url": "https://shipangular.com/",
-                      "description": "Angular SaaS boilerplate and starter kit"
+                      "description": "Angular SaaS boilerplate and starter kit",
+                      "tags": ["angular", "frontend", "tool", "boilerplate", "paid"]
                     }
                   ]
                 },
@@ -208,12 +241,14 @@
                     {
                       "label": "Reactlingo",
                       "url": "https://www.reactlingo.com/",
-                      "description": "Learn React interactively"
+                      "description": "Learn React interactively",
+                      "tags": ["react", "frontend", "interactive", "beginner", "free"]
                     },
                     {
                       "label": "FreeCodeCamp course",
                       "url": "https://www.freecodecamp.org/learn/front-end-development-libraries-v9/",
-                      "description": "Free React development course"
+                      "description": "Free React development course",
+                      "tags": ["react", "frontend", "free", "course", "beginner"]
                     }
                   ]
                 },
@@ -223,17 +258,20 @@
                     {
                       "label": "CSSBattle",
                       "url": "https://cssbattle.dev/",
-                      "description": "CSS code-golfing challenges"
+                      "description": "CSS code-golfing challenges",
+                      "tags": ["css", "frontend", "interactive", "game", "free"]
                     },
                     {
                       "label": "Codier",
                       "url": "https://codier.io/",
-                      "description": "Frontend coding challenges"
+                      "description": "Frontend coding challenges",
+                      "tags": ["css", "frontend", "interactive", "practice", "free"]
                     },
                     {
                       "label": "Wes Bos Courses",
                       "url": "https://courses.wesbos.com/account",
-                      "description": "Premium web development courses"
+                      "description": "Premium web development courses",
+                      "tags": ["paid", "course", "javascript", "css", "frontend"]
                     }
                   ]
                 }
@@ -245,22 +283,26 @@
                 {
                   "label": "MIT OpenCourseWare – Algorithms",
                   "url": "https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-046j-design-and-analysis-of-algorithms-spring-2015/",
-                  "description": "Free MIT algorithms course"
+                  "description": "Free MIT algorithms course",
+                  "tags": ["free", "course", "algorithms", "advanced", "university"]
                 },
                 {
                   "label": "The Algorithms",
                   "url": "https://the-algorithms.com/",
-                  "description": "Algorithm implementations in multiple languages"
+                  "description": "Algorithm implementations in multiple languages",
+                  "tags": ["free", "open source", "algorithms", "reference", "beginner"]
                 },
                 {
                   "label": "LeetCode",
                   "url": "https://leetcode.com/",
-                  "description": "Coding interview practice platform"
+                  "description": "Coding interview practice platform",
+                  "tags": ["interview", "algorithms", "practice", "advanced", "free"]
                 },
                 {
                   "label": "HackerRank",
                   "url": "https://www.hackerrank.com/",
-                  "description": "Coding challenges and competitions"
+                  "description": "Coding challenges and competitions",
+                  "tags": ["interview", "algorithms", "practice", "free", "competitive"]
                 }
               ]
             }
@@ -272,12 +314,14 @@
             {
               "label": "Instructables",
               "url": "https://www.instructables.com/",
-              "description": "Community DIY projects and step-by-step how-to guides"
+              "description": "Community DIY projects and step-by-step how-to guides",
+              "tags": ["free", "diy", "tutorial", "hardware", "open source"]
             },
             {
               "label": "iFixit (PT-BR)",
               "url": "https://pt.ifixit.com/",
-              "description": "Free step-by-step repair guides for devices and hardware"
+              "description": "Free step-by-step repair guides for devices and hardware",
+              "tags": ["free", "diy", "hardware", "portuguese", "tutorial"]
             }
           ]
         },
@@ -287,7 +331,8 @@
             {
               "label": "musictheory.net",
               "url": "https://www.musictheory.net/",
-              "description": "Free lessons, exercises and tools for music theory"
+              "description": "Free lessons, exercises and tools for music theory",
+              "tags": ["free", "interactive", "beginner", "tool", "course"]
             }
           ]
         },
@@ -297,12 +342,36 @@
             {
               "label": "Duolingo",
               "url": "https://www.duolingo.com/",
-              "description": "Language learning platform"
+              "description": "Language learning platform",
+              "tags": ["free", "interactive", "beginner", "game", "mobile"]
             },
             {
               "label": "Memrise",
               "url": "https://www.memrise.com/",
-              "description": "Language learning with spaced repetition"
+              "description": "Language learning with spaced repetition",
+              "tags": ["free", "interactive", "beginner", "mobile"]
+            }
+          ]
+        },
+        {
+          "name": "Business",
+          "links": [
+            {
+              "label": "Santander X",
+              "url": "https://www.santanderx.com/en/index.html",
+              "description": "Santander platform for entrepreneurship, scholarships, and business education",
+              "tags": ["business", "free", "entrepreneurship", "scholarships", "career"]
+            }
+          ]
+        },
+        {
+          "name": "Libraries",
+          "links": [
+            {
+              "label": "WeLib",
+              "url": "https://welib.gl/",
+              "description": "Digital library with free access to 43 million books and 98 million academic papers",
+              "tags": ["books", "free", "research", "academic", "library"]
             }
           ]
         }
@@ -318,17 +387,20 @@
             {
               "label": "Refactoring Guru",
               "url": "https://refactoring.guru/",
-              "description": "Design patterns and refactoring guide"
+              "description": "Design patterns and refactoring guide",
+              "tags": ["free", "reference", "advanced", "architecture", "backend"]
             },
             {
               "label": "doFactory .NET Patterns",
               "url": "https://www.dofactory.com/net/design-patterns",
-              "description": ".NET design patterns reference"
+              "description": ".NET design patterns reference",
+              "tags": ["free", "dotnet", "reference", "advanced", "architecture"]
             },
             {
               "label": "DDD Community",
               "url": "https://dddcommunity.org/",
-              "description": "Domain-Driven Design resources"
+              "description": "Domain-Driven Design resources",
+              "tags": ["free", "reference", "advanced", "architecture", "backend"]
             }
           ]
         },
@@ -338,12 +410,14 @@
             {
               "label": "roadmap.sh",
               "url": "https://roadmap.sh/",
-              "description": "Developer roadmaps and guides"
+              "description": "Developer roadmaps and guides",
+              "tags": ["free", "reference", "beginner", "advanced", "full-stack"]
             },
             {
               "label": "Technical Interviews",
               "url": "https://technicalinterviews.dev/",
-              "description": "System design interview preparation"
+              "description": "System design interview preparation",
+              "tags": ["interview", "advanced", "system design", "paid"]
             }
           ]
         }
@@ -359,12 +433,14 @@
             {
               "label": "Kubernetes on Azure",
               "url": "https://docs.microsoft.com/pt-br/learn/paths/intro-to-kubernetes-on-azure/",
-              "description": "Learn Kubernetes on Microsoft Azure"
+              "description": "Learn Kubernetes on Microsoft Azure",
+              "tags": ["free", "kubernetes", "docker", "cloud", "beginner"]
             },
             {
               "label": "Introduction to Kubernetes (edX)",
               "url": "https://learning.edx.org/course/course-v1:LinuxFoundationX+LFS158x+1T2024/home",
-              "description": "Free Kubernetes fundamentals course"
+              "description": "Free Kubernetes fundamentals course",
+              "tags": ["free", "kubernetes", "course", "beginner", "devops"]
             }
           ]
         },
@@ -374,12 +450,14 @@
             {
               "label": "KodeKloud",
               "url": "https://kodekloud.com/",
-              "description": "DevOps and cloud training platform"
+              "description": "DevOps and cloud training platform",
+              "tags": ["course", "devops", "kubernetes", "docker", "paid"]
             },
             {
               "label": "AWS Training",
               "url": "https://www.aws.training/",
-              "description": "Official AWS training resources"
+              "description": "Official AWS training resources",
+              "tags": ["free", "aws", "cloud", "course", "beginner"]
             }
           ]
         },
@@ -389,12 +467,79 @@
             {
               "label": "WireGuard",
               "url": "https://www.wireguard.com/",
-              "description": "Modern VPN protocol"
+              "description": "Modern VPN protocol",
+              "tags": ["free", "vpn", "privacy", "open source", "self-hosted"]
             },
             {
               "label": "WireGuard on Raspberry Pi",
               "url": "https://www.wundertech.net/setup-wireguard-on-a-raspberry-pi-vpn-setup-tutorial/",
-              "description": "Setup guide for WireGuard VPN"
+              "description": "Setup guide for WireGuard VPN",
+              "tags": ["vpn", "tutorial", "self-hosted", "privacy", "hardware"]
+            }
+          ]
+        },
+        {
+          "name": "Deployment & Hosting",
+          "links": [
+            {
+              "label": "Firebase Hosting",
+              "url": "https://firebase.google.com/products/hosting",
+              "description": "Fast and secure hosting for web apps by Google",
+              "tags": ["hosting", "free", "google", "frontend", "serverless"]
+            },
+            {
+              "label": "Heroku",
+              "url": "https://www.heroku.com/",
+              "description": "Cloud platform for building, deploying, and managing apps",
+              "tags": ["hosting", "paid", "backend", "full-stack", "paas"]
+            },
+            {
+              "label": "Netlify",
+              "url": "https://www.netlify.com/",
+              "description": "Platform for deploying static sites and serverless functions",
+              "tags": ["hosting", "free", "frontend", "serverless", "jamstack"]
+            },
+            {
+              "label": "Cloudflare Pages",
+              "url": "https://pages.cloudflare.com/",
+              "description": "Fast and free hosting with global CDN and edge functions",
+              "tags": ["hosting", "free", "cdn", "frontend", "serverless"]
+            },
+            {
+              "label": "Vercel",
+              "url": "https://vercel.com/",
+              "description": "Deploy frontend frameworks and static sites with zero config",
+              "tags": ["hosting", "free", "frontend", "react", "serverless"]
+            },
+            {
+              "label": "Render",
+              "url": "https://render.com/",
+              "description": "Cloud platform to deploy web apps, APIs, and databases",
+              "tags": ["hosting", "free", "full-stack", "backend", "paas"]
+            },
+            {
+              "label": "Railway",
+              "url": "https://railway.app/",
+              "description": "Infrastructure platform for instant app deployment",
+              "tags": ["hosting", "free", "backend", "full-stack", "paas"]
+            },
+            {
+              "label": "Fly.io",
+              "url": "https://fly.io/",
+              "description": "Deploy full-stack apps close to users with edge computing",
+              "tags": ["hosting", "free", "backend", "edge", "docker"]
+            },
+            {
+              "label": "GitHub Pages",
+              "url": "https://pages.github.com/",
+              "description": "Free static site hosting directly from GitHub repositories",
+              "tags": ["hosting", "free", "frontend", "github", "open source"]
+            },
+            {
+              "label": "Surge",
+              "url": "https://surge.sh/",
+              "description": "Simple static web publishing via CLI",
+              "tags": ["hosting", "free", "frontend", "tool", "beginner"]
             }
           ]
         }
@@ -410,12 +555,20 @@
             {
               "label": "TryHackMe",
               "url": "https://tryhackme.com/dashboard",
-              "description": "Hands-on cybersecurity training"
+              "description": "Hands-on cybersecurity training",
+              "tags": ["security", "interactive", "beginner", "advanced", "free"]
             },
             {
               "label": "Fail2Ban SSH Protection",
               "url": "https://www.digitalocean.com/community/tutorials/how-to-protect-ssh-with-fail2ban-on-ubuntu-20-04",
-              "description": "Secure SSH with fail2ban"
+              "description": "Secure SSH with fail2ban",
+              "tags": ["security", "tutorial", "self-hosted", "devops", "free"]
+            },
+            {
+              "label": "pwn.college",
+              "url": "https://pwn.college/",
+              "description": "Hands-on cybersecurity education platform with belt-based progression from Arizona State University",
+              "tags": ["security", "free", "interactive", "beginner", "course", "hacking"]
             }
           ]
         },
@@ -425,22 +578,26 @@
             {
               "label": "OSINT Framework",
               "url": "https://osintframework.com/",
-              "description": "Open-source intelligence gathering tools"
+              "description": "Open-source intelligence gathering tools",
+              "tags": ["security", "tool", "open source", "free", "advanced"]
             },
             {
               "label": "ProtonMail",
               "url": "https://proton.me/mail",
-              "description": "Secure email service"
+              "description": "Secure email service",
+              "tags": ["privacy", "security", "free", "tool", "encrypted"]
             },
             {
               "label": "ProtonVPN",
               "url": "https://proton.me/vpn",
-              "description": "Privacy-focused VPN service"
+              "description": "Privacy-focused VPN service",
+              "tags": ["vpn", "privacy", "security", "free", "tool"]
             },
             {
               "label": "OWASP Cheat Sheet",
               "url": "https://cheatsheetseries.owasp.org/",
-              "description": "OWASP security cheat sheets and best practices"
+              "description": "OWASP security cheat sheets and best practices",
+              "tags": ["security", "reference", "free", "advanced", "open source"]
             }
           ]
         },
@@ -450,7 +607,8 @@
             {
               "label": "JWT Authentication Example",
               "url": "https://github.com/WebDevSimplified/JWT-Authentication",
-              "description": "JWT implementation tutorial"
+              "description": "JWT implementation tutorial",
+              "tags": ["security", "tutorial", "open source", "backend", "javascript"]
             }
           ]
         }
@@ -466,37 +624,44 @@
             {
               "label": "There's An AI For That (Free)",
               "url": "https://free.theresanaiforthat.com/",
-              "description": "Curated directory of AI tools with free plans and trials"
+              "description": "Curated directory of AI tools with free plans and trials",
+              "tags": ["ai", "free", "tool", "directory"]
             },
             {
               "label": "Google AI Studio",
               "url": "https://aistudio.google.com/",
-              "description": "Google's AI experimentation platform"
+              "description": "Google's AI experimentation platform",
+              "tags": ["ai", "ml", "free", "tool", "api"]
             },
             {
               "label": "Groq",
               "url": "https://groq.com/",
-              "description": "Fast AI inference platform"
+              "description": "Fast AI inference platform",
+              "tags": ["ai", "ml", "api", "free", "tool"]
             },
             {
               "label": "Ollama",
               "url": "https://ollama.com/",
-              "description": "Run AI models locally"
+              "description": "Run AI models locally",
+              "tags": ["ai", "ml", "self-hosted", "open source", "free"]
             },
             {
               "label": "LockedIn AI",
               "url": "https://www.lockedinai.com/",
-              "description": "AI-powered career platform"
+              "description": "AI-powered career platform",
+              "tags": ["ai", "tool", "interview", "jobs", "paid"]
             },
             {
               "label": "Hugging Face",
               "url": "https://huggingface.co/",
-              "description": "AI model hub and community"
+              "description": "AI model hub and community",
+              "tags": ["ai", "ml", "open source", "free", "api"]
             },
             {
               "label": "Kaggle: Machine Learning",
               "url": "https://www.kaggle.com/",
-              "description": "Data science competitions and datasets"
+              "description": "Data science competitions and datasets",
+              "tags": ["ml", "free", "python", "data science", "advanced"]
             }
           ]
         },
@@ -506,12 +671,14 @@
             {
               "label": "Using Groq Llama 3 Locally",
               "url": "https://www.kdnuggets.com/using-groq-llama-3-70b-locally-step-by-step-guide",
-              "description": "Guide to running Llama 3 with Groq"
+              "description": "Guide to running Llama 3 with Groq",
+              "tags": ["ai", "ml", "tutorial", "self-hosted", "advanced"]
             },
             {
               "label": "A Biblioteca do Claude",
               "url": "https://brunasantanna.com/biblioteca",
-              "description": "Portuguese-language library of guides, prompts, and resources for mastering Claude AI"
+              "description": "Portuguese-language library of guides, prompts, and resources for mastering Claude AI",
+              "tags": ["ai", "portuguese", "tutorial", "free", "beginner"]
             }
           ]
         },
@@ -521,37 +688,44 @@
             {
               "label": "Lovable",
               "url": "https://lovable.dev/",
-              "description": "AI-powered app creation platform"
+              "description": "AI-powered app creation platform",
+              "tags": ["ai", "no-code", "tool", "full-stack", "paid"]
             },
             {
               "label": "Emergent",
               "url": "https://emergent.sh/",
-              "description": "Build AI applications quickly"
+              "description": "Build AI applications quickly",
+              "tags": ["ai", "tool", "full-stack", "paid"]
             },
             {
               "label": "Aura.build",
               "url": "https://aura.build/",
-              "description": "AI-assisted application builder"
+              "description": "AI-assisted application builder",
+              "tags": ["ai", "no-code", "tool", "frontend", "paid"]
             },
             {
               "label": "Bolt.new",
               "url": "https://bolt.new/",
-              "description": "AI-powered full-stack web development"
+              "description": "AI-powered full-stack web development",
+              "tags": ["ai", "full-stack", "tool", "no-code", "free"]
             },
             {
               "label": "Replit",
               "url": "https://replit.com/",
-              "description": "Online IDE for rapid app development"
+              "description": "Online IDE for rapid app development",
+              "tags": ["ide", "ai", "tool", "beginner", "free"]
             },
             {
               "label": "Firebase Studio",
               "url": "https://firebase.google.com/",
-              "description": "Backend-as-a-service platform"
+              "description": "Backend-as-a-service platform",
+              "tags": ["backend", "api", "free", "tool", "cloud"]
             },
             {
               "label": "v0 by Vercel",
               "url": "https://v0.dev/",
-              "description": "AI-powered UI component generation"
+              "description": "AI-powered UI component generation",
+              "tags": ["ai", "frontend", "tool", "react", "free"]
             }
           ]
         }
@@ -567,17 +741,20 @@
             {
               "label": "Visual Studio Code",
               "url": "https://code.visualstudio.com/",
-              "description": "Popular code editor with extensions"
+              "description": "Popular code editor with extensions",
+              "tags": ["ide", "free", "open source", "tool", "beginner"]
             },
             {
               "label": "JetBrains IDEs",
               "url": "https://www.jetbrains.com/products.html",
-              "description": "Professional IDEs for various programming languages"
+              "description": "Professional IDEs for various programming languages",
+              "tags": ["ide", "paid", "advanced", "tool", "java"]
             },
             {
               "label": "GitHub Codespaces",
               "url": "https://github.com/features/codespaces",
-              "description": "Cloud-based development environments"
+              "description": "Cloud-based development environments",
+              "tags": ["ide", "cloud", "tool", "free", "devops"]
             }
           ]
         },
@@ -587,37 +764,50 @@
             {
               "label": "Free for Developers",
               "url": "https://free-for.dev/#/",
-              "description": "Directory of services with free tiers for developers"
+              "description": "Directory of services with free tiers for developers",
+              "tags": ["free", "reference", "tool", "directory", "open source"]
             },
             {
               "label": "Whereby",
               "url": "https://whereby.com/",
-              "description": "Browser-based video meetings with no downloads"
+              "description": "Browser-based video meetings with no downloads",
+              "tags": ["tool", "free", "remote", "communication"]
             },
             {
               "label": "Swagger Editor",
               "url": "https://editor.swagger.io/",
-              "description": "Design and document APIs with OpenAPI specification"
+              "description": "Design and document APIs with OpenAPI specification",
+              "tags": ["api", "tool", "free", "open source", "documentation"]
             },
             {
               "label": "Postman",
               "url": "https://www.postman.com/",
-              "description": "API development and testing tool"
+              "description": "API development and testing tool",
+              "tags": ["api", "tool", "free", "testing", "backend"]
             },
             {
               "label": "Insomnia",
               "url": "https://insomnia.rest/",
-              "description": "API design and testing platform"
+              "description": "API design and testing platform",
+              "tags": ["api", "tool", "free", "open source", "testing"]
             },
             {
               "label": "Fiddler",
               "url": "https://www.telerik.com/fiddler",
-              "description": "Web debugging proxy tool"
+              "description": "Web debugging proxy tool",
+              "tags": ["tool", "debugging", "security", "free", "api"]
             },
             {
               "label": "NextDNS",
               "url": "https://nextdns.io/",
-              "description": "Privacy-focused DNS service"
+              "description": "Privacy-focused DNS service",
+              "tags": ["privacy", "security", "tool", "free", "self-hosted"]
+            },
+            {
+              "label": "PhoneBox",
+              "url": "https://github.com/ersinkoc/phonebox",
+              "description": "Turn an old Android phone into a customizable desk panel and touch control deck with 124 widgets",
+              "tags": ["tool", "open source", "free", "dotnet", "self-hosted", "dashboard"]
             }
           ]
         },
@@ -627,22 +817,26 @@
             {
               "label": "ZType",
               "url": "https://zty.pe/",
-              "description": "Typing game to build keyboard speed and accuracy"
+              "description": "Typing game to build keyboard speed and accuracy",
+              "tags": ["game", "free", "interactive", "beginner", "tool"]
             },
             {
               "label": "CodeSignal",
               "url": "https://codesignal.com/",
-              "description": "Practice coding and prepare for technical interviews"
+              "description": "Practice coding and prepare for technical interviews",
+              "tags": ["interview", "practice", "free", "advanced", "algorithms"]
             },
             {
               "label": "CodinGame",
               "url": "https://www.codingame.com/",
-              "description": "Learn coding through games and challenges"
+              "description": "Learn coding through games and challenges",
+              "tags": ["game", "interactive", "free", "beginner", "advanced"]
             },
             {
               "label": "OneCompiler",
               "url": "https://onecompiler.com/",
-              "description": "Online compiler for quick code testing"
+              "description": "Online compiler for quick code testing",
+              "tags": ["tool", "free", "ide", "beginner", "interactive"]
             }
           ]
         },
@@ -652,27 +846,32 @@
             {
               "label": "Unsplash",
               "url": "https://unsplash.com/",
-              "description": "Free high-resolution stock photography"
+              "description": "Free high-resolution stock photography",
+              "tags": ["free", "design", "images", "open source"]
             },
             {
               "label": "Pexels (PT-BR)",
               "url": "https://www.pexels.com/pt-br/",
-              "description": "Free stock photos and videos"
+              "description": "Free stock photos and videos",
+              "tags": ["free", "design", "images", "portuguese"]
             },
             {
               "label": "unDraw",
               "url": "https://undraw.co/",
-              "description": "Open-source illustrations with customizable colors"
+              "description": "Open-source illustrations with customizable colors",
+              "tags": ["free", "design", "open source", "frontend", "illustrations"]
             },
             {
               "label": "Icon Icons",
               "url": "https://icon-icons.com/",
-              "description": "Free icons in multiple formats and styles"
+              "description": "Free icons in multiple formats and styles",
+              "tags": ["free", "design", "icons", "frontend"]
             },
             {
               "label": "DaFont (PT)",
               "url": "https://www.dafont.com/pt/",
-              "description": "Large catalog of free and demo fonts"
+              "description": "Large catalog of free and demo fonts",
+              "tags": ["free", "design", "fonts", "portuguese"]
             }
           ]
         },
@@ -682,12 +881,14 @@
             {
               "label": "Canva",
               "url": "https://www.canva.com/",
-              "description": "Design platform for creating presentations and graphics"
+              "description": "Design platform for creating presentations and graphics",
+              "tags": ["design", "no-code", "free", "tool", "beginner"]
             },
             {
               "label": "Flowbite",
               "url": "https://flowbite-admin-dashboard.vercel.app/",
-              "description": "Tailwind CSS admin dashboard components"
+              "description": "Tailwind CSS admin dashboard components",
+              "tags": ["css", "frontend", "free", "open source", "design"]
             }
           ]
         }
@@ -703,7 +904,8 @@
             {
               "label": "Photofeeler",
               "url": "https://www.photofeeler.com/",
-              "description": "Feedback on how your profile photos come across"
+              "description": "Feedback on how your profile photos come across",
+              "tags": ["tool", "free", "jobs", "personal branding"]
             }
           ]
         },
@@ -713,12 +915,14 @@
             {
               "label": "HackerRank",
               "url": "https://www.hackerrank.com/dashboard",
-              "description": "Technical interview preparation"
+              "description": "Technical interview preparation",
+              "tags": ["interview", "practice", "free", "algorithms", "advanced"]
             },
             {
               "label": "Codility",
               "url": "https://app.codility.com/programmers/",
-              "description": "Coding assessment platform"
+              "description": "Coding assessment platform",
+              "tags": ["interview", "practice", "free", "algorithms", "advanced"]
             }
           ]
         },
@@ -728,47 +932,62 @@
             {
               "label": "We Work Remotely",
               "url": "https://weworkremotely.com/",
-              "description": "Remote job listings"
+              "description": "Remote job listings",
+              "tags": ["jobs", "remote", "free", "full-stack", "backend"]
             },
             {
               "label": "Remote OK",
               "url": "https://remoteok.io/",
-              "description": "Remote job board for tech roles"
+              "description": "Remote job board for tech roles",
+              "tags": ["jobs", "remote", "free", "backend", "frontend"]
             },
             {
               "label": "6nomads",
               "url": "https://6nomads.com/",
-              "description": "Remote job board for digital nomads"
+              "description": "Remote job board for digital nomads",
+              "tags": ["jobs", "remote", "free", "nomad"]
             },
             {
               "label": "Wellfound",
               "url": "https://wellfound.com/",
-              "description": "Startup jobs and career opportunities"
+              "description": "Startup jobs and career opportunities",
+              "tags": ["jobs", "free", "startup", "remote"]
             },
             {
               "label": "Indeed",
               "url": "https://www.indeed.com/",
-              "description": "Job search platform with remote filters"
+              "description": "Job search platform with remote filters",
+              "tags": ["jobs", "free", "remote", "beginner", "advanced"]
             },
             {
               "label": "ZipRecruiter",
               "url": "https://www.ziprecruiter.com/",
-              "description": "Job matching and application platform"
+              "description": "Job matching and application platform",
+              "tags": ["jobs", "free", "remote", "tool"]
             },
             {
               "label": "Turing",
               "url": "https://www.turing.com/",
-              "description": "Remote software engineering jobs"
+              "description": "Remote software engineering jobs",
+              "tags": ["jobs", "remote", "free", "advanced", "full-stack"]
             },
             {
               "label": "VanHack",
               "url": "https://www.vanhack.com/",
-              "description": "Remote tech jobs and hiring events"
+              "description": "Remote tech jobs and hiring events",
+              "tags": ["jobs", "remote", "free", "advanced"]
             },
             {
               "label": "LinkedIn",
               "url": "https://www.linkedin.com/jobs/",
-              "description": "Professional networking and job search"
+              "description": "Professional networking and job search",
+              "tags": ["jobs", "free", "remote", "beginner", "advanced"]
+            },
+            {
+              "label": "Career Ops",
+              "url": "https://github.com/career-ops-hq/career-ops",
+              "description": "Open-source AI job search agent that scores jobs against your CV, tailors resumes, and preps interviews",
+              "tags": ["jobs", "ai", "open source", "free", "interview", "resume"]
             }
           ]
         }
@@ -784,7 +1003,8 @@
             {
               "label": "TV Time - Up Next",
               "url": "https://asynclucas.github.io/tv-time/",
-              "description": "Local-first tracker for watched shows and upcoming episodes"
+              "description": "Local-first tracker for watched shows and upcoming episodes",
+              "tags": ["tool", "free", "open source", "javascript", "frontend"]
             }
           ]
         },
@@ -794,7 +1014,8 @@
             {
               "label": "WhatsApp Bot with n8n",
               "url": "https://blog.n8n.io/whatsapp-bot/",
-              "description": "Build WhatsApp automation workflows"
+              "description": "Build WhatsApp automation workflows",
+              "tags": ["tutorial", "automation", "no-code", "self-hosted", "free"]
             }
           ]
         },
@@ -804,22 +1025,31 @@
             {
               "label": "Side Hustle with ChatGPT",
               "url": "https://www.forbes.com/sites/rachelwells/2025/06/30/5-chatgpt-prompts-to-launch-a-5000month-side-hustle/",
-              "description": "ChatGPT prompts for side income"
+              "description": "ChatGPT prompts for side income",
+              "tags": ["ai", "beginner", "jobs", "tool"]
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "name": "Gaming",
+      "description": "Browser-based games and multiplayer experiences.",
+      "children": [
         {
-          "name": "Gaming",
+          "name": "Racing",
           "links": [
             {
               "label": "NFS Underground 2 Revived",
               "url": "https://nfsu2.xyz/",
-              "description": "Browser port of Need for Speed: Underground 2 using WebAssembly and WebGPU with multiplayer support"
+              "description": "Browser port of Need for Speed: Underground 2 using WebAssembly and WebGPU with multiplayer support",
+              "tags": ["game", "racing", "free", "multiplayer", "browser", "webassembly"]
             },
             {
               "label": "NFS Most Wanted Online",
               "url": "https://nfsmwo.com/en-gb",
-              "description": "Multiplayer conversion of Need for Speed: Most Wanted (2005) with online races, freeroam, and leaderboards"
+              "description": "Multiplayer conversion of Need for Speed: Most Wanted (2005) with online races, freeroam, and leaderboards",
+              "tags": ["game", "racing", "free", "multiplayer", "online", "competitive"]
             }
           ]
         }
