@@ -692,6 +692,12 @@
               "url": "https://www.kaggle.com/",
               "description": "Data science competitions and datasets",
               "tags": ["ml", "free", "python", "data science", "advanced"]
+            },
+            {
+              "label": "Anthropic Courses",
+              "url": "https://anthropic.skilljar.com/",
+              "description": "Official Anthropic learning platform with courses on Claude, Claude Code, API, and AI fluency",
+              "tags": ["ai", "free", "course", "beginner", "api"]
             }
           ]
         },
