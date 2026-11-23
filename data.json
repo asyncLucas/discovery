@@ -322,6 +322,12 @@
               "url": "https://pt.ifixit.com/",
               "description": "Free step-by-step repair guides for devices and hardware",
               "tags": ["free", "diy", "hardware", "portuguese", "tutorial"]
+            },
+            {
+              "label": "CarCareKiosk",
+              "url": "https://www.carcarekiosk.com/",
+              "description": "60,000+ free how-to videos for car maintenance and repair by vehicle make, model, and year",
+              "tags": ["free", "diy", "automotive", "video", "tutorial"]
             }
           ]
         },
