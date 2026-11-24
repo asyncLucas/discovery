@@ -125,6 +125,8 @@ function initChart(data) {
         expandAndCollapse: true,
         symbolSize: 12,
         animationDuration: 750,
+        nodeGap: 24,
+        layerPadding: 120,
         label: {
           position: 'left',
           verticalAlign: 'middle',

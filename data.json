@@ -844,6 +844,12 @@
               "url": "https://github.com/ersinkoc/phonebox",
               "description": "Turn an old Android phone into a customizable desk panel and touch control deck with 124 widgets",
               "tags": ["tool", "open source", "free", "dotnet", "self-hosted", "dashboard"]
+            },
+            {
+              "label": "GitDiagram",
+              "url": "https://gitdiagram.com/",
+              "description": "Turn any GitHub repo into an interactive architecture diagram instantly",
+              "tags": ["tool", "free", "github", "visualization", "open source"]
             }
           ]
         },
