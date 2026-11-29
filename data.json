@@ -1112,6 +1112,17 @@
               "tags": ["game", "racing", "free", "multiplayer", "online", "competitive"]
             }
           ]
+        },
+        {
+          "name": "Retro & Emulation",
+          "links": [
+            {
+              "label": "rec0ded88",
+              "url": "https://rec0ded88.com/",
+              "description": "Browser-based retro gaming and emulation platform with game stats, reviews, and guides",
+              "tags": ["game", "retro", "emulation", "browser", "free"]
+            }
+          ]
         }
       ]
     }
