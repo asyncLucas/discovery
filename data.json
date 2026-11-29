@@ -464,6 +464,12 @@
               "url": "https://www.aws.training/",
               "description": "Official AWS training resources",
               "tags": ["free", "aws", "cloud", "course", "beginner"]
+            },
+            {
+              "label": "GitHub Foundations Certification",
+              "url": "https://education.github.com/experiences/foundations_certificate",
+              "description": "Entry-level GitHub certification with free prep resources; exam fee waived for verified students",
+              "tags": ["certification", "github", "git", "beginner", "free"]
             }
           ]
         },
@@ -698,6 +704,35 @@
               "url": "https://anthropic.skilljar.com/",
               "description": "Official Anthropic learning platform with courses on Claude, Claude Code, API, and AI fluency",
               "tags": ["ai", "free", "course", "beginner", "api"]
+            }
+          ]
+        },
+        {
+          "name": "AI Courses & Certifications",
+          "links": [
+            {
+              "label": "Claude Certified Architect",
+              "url": "https://www.claude.com/blog/four-role-based-claude-certifications",
+              "description": "Anthropic's role-based certifications for building production-grade applications with Claude (proctored exam, Claude Partner Network)",
+              "tags": ["ai", "certification", "claude", "paid", "advanced"]
+            },
+            {
+              "label": "Google AI Essentials",
+              "url": "https://grow.google/ai-essentials/",
+              "description": "Self-paced Google course on using generative AI for daily tasks, with a Google certificate",
+              "tags": ["ai", "course", "certification", "beginner", "paid"]
+            },
+            {
+              "label": "NVIDIA: AI for All",
+              "url": "https://academy.nvidia.com/en/course/ai-for-all-from-basics-to-genai-practice/",
+              "description": "Free 3-hour NVIDIA course from AI basics to hands-on generative AI practice",
+              "tags": ["ai", "free", "course", "beginner", "nvidia"]
+            },
+            {
+              "label": "NVIDIA: Agentic AI Explained",
+              "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-39+V1",
+              "description": "Free 1-hour NVIDIA DLI course introducing agentic AI and autonomous software agents",
+              "tags": ["ai", "free", "course", "agents", "nvidia"]
             }
           ]
         },
