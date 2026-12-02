@@ -1123,6 +1123,12 @@
               "url": "https://blog.n8n.io/whatsapp-bot/",
               "description": "Build WhatsApp automation workflows",
               "tags": ["tutorial", "automation", "no-code", "self-hosted", "free"]
+            },
+            {
+              "label": "Nod by n8n",
+              "url": "https://nod.n8n.io/",
+              "description": "n8n Labs' open-source local personal AI agent (research preview) that can build, test, and run n8n workflows",
+              "tags": ["ai", "automation", "agents", "open source", "tool"]
             }
           ]
         },
