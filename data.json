@@ -949,6 +949,12 @@
               "url": "https://www.dafont.com/pt/",
               "description": "Large catalog of free and demo fonts",
               "tags": ["free", "design", "fonts", "portuguese"]
+            },
+            {
+              "label": "Originkit",
+              "url": "https://www.originkit.dev/",
+              "description": "Animated UI component library with code for React, Next.js, Vite, and Framer, plus an MCP server for AI tools",
+              "tags": ["design", "frontend", "react", "components", "animation", "free"]
             }
           ]
         },
