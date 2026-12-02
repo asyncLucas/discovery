@@ -885,6 +885,12 @@
               "url": "https://gitdiagram.com/",
               "description": "Turn any GitHub repo into an interactive architecture diagram instantly",
               "tags": ["tool", "free", "github", "visualization", "open source"]
+            },
+            {
+              "label": "TwinDesk",
+              "url": "https://github.com/InukaAsith/TwinDesk/",
+              "description": "Share screens, apps, files, clipboard, notifications, and mouse/keyboard between Mac, Windows, Linux, and Android over your local network, with no cloud or accounts",
+              "tags": ["tool", "open source", "free", "android", "cross-platform", "privacy"]
             }
           ]
         },
