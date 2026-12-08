@@ -733,6 +733,66 @@
               "url": "https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-39+V1",
               "description": "Free 1-hour NVIDIA DLI course introducing agentic AI and autonomous software agents",
               "tags": ["ai", "free", "course", "agents", "nvidia"]
+            },
+            {
+              "label": "Anthropic: Claude Code in Action",
+              "url": "https://academy.claude.com/courses/claude-code-in-action",
+              "description": "Free ~1h Anthropic Academy course on using Claude Code in real development workflows, with a badge",
+              "tags": ["ai", "free", "course", "claude", "certification"]
+            },
+            {
+              "label": "Google: Introduction to Generative AI",
+              "url": "https://www.cloudskillsboost.google/course_templates/536",
+              "description": "Free 45-minute Google Cloud Skills Boost course on generative AI basics, with a badge",
+              "tags": ["ai", "free", "course", "beginner", "certification"]
+            },
+            {
+              "label": "Microsoft: AI Fluency",
+              "url": "https://learn.microsoft.com/en-us/training/paths/ai-fluency/",
+              "description": "Free ~4.5h Microsoft Learn path on using AI effectively (Learn badges/trophy, not a formal certification)",
+              "tags": ["ai", "free", "course", "beginner", "microsoft"]
+            },
+            {
+              "label": "IBM: Artificial Intelligence Fundamentals",
+              "url": "https://skillsbuild.org/digital-credentials",
+              "description": "Free 10+ hour IBM SkillsBuild course with a Credly badge (search for it on the credentials page; free account required)",
+              "tags": ["ai", "free", "course", "beginner", "certification"]
+            },
+            {
+              "label": "AWS: Introduction to Generative AI - Art of the Possible",
+              "url": "https://skillbuilder.aws/search?searchText=introduction+to+generative+ai+art+of+the+possible",
+              "description": "Free 1-hour AWS Skill Builder course on generative AI use cases, risks, and benefits",
+              "tags": ["ai", "free", "course", "beginner", "aws"]
+            },
+            {
+              "label": "Salesforce: Agentblazer Champion 2026",
+              "url": "https://trailhead.salesforce.com/content/learn/trails/become-an-agentblazer-champion-2026",
+              "description": "Free ~11h Trailhead trail on AI agents and Agentforce (Trailhead status, not a proctored certification)",
+              "tags": ["ai", "free", "course", "agents", "salesforce"]
+            },
+            {
+              "label": "Cisco: Introduction to Modern AI",
+              "url": "https://www.netacad.com/courses/introduction-to-modern-ai/",
+              "description": "Free 6-hour Cisco Networking Academy course on modern AI, with a digital badge",
+              "tags": ["ai", "free", "course", "beginner", "certification"]
+            },
+            {
+              "label": "HubSpot: AEO Fundamentals",
+              "url": "https://academy.hubspot.com/courses/seo-training",
+              "description": "Free ~2h HubSpot Academy certification on answer engine optimization: getting content into AI search answers",
+              "tags": ["ai", "free", "course", "seo", "certification"]
+            },
+            {
+              "label": "Elements of AI",
+              "url": "https://www.elementsofai.com/",
+              "description": "University of Helsinki's free AI course; Part 1 certificate is free, Part 2 (Building AI) certificate costs €50",
+              "tags": ["ai", "free", "course", "beginner", "certification"]
+            },
+            {
+              "label": "Fundação Bradesco: FluêncIA em IA",
+              "url": "https://www.ev.org.br/cursos/fluencia",
+              "description": "Free 4-hour AI course in Portuguese, with a certificate for scoring 70% on the final assessment",
+              "tags": ["ai", "free", "course", "beginner", "portuguese"]
             }
           ]
         },
