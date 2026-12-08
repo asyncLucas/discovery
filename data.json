@@ -1176,6 +1176,17 @@
               "tags": ["game", "retro", "emulation", "browser", "free"]
             }
           ]
+        },
+        {
+          "name": "Game Streaming",
+          "links": [
+            {
+              "label": "Sunshine",
+              "url": "https://github.com/SunshineStream/Sunshine",
+              "description": "Self-hosted game stream host for Moonlight: stream your PC games to any device with low latency",
+              "tags": ["game", "streaming", "self-hosted", "open source", "free"]
+            }
+          ]
         }
       ]
     }
