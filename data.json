@@ -83,6 +83,12 @@
                   "url": "https://www.studyfetch.com/",
                   "description": "AI-powered learning platform",
                   "tags": ["ai", "course", "tool", "interactive"]
+                },
+                {
+                  "label": "CS50",
+                  "url": "https://cs50.harvard.edu/x/",
+                  "description": "Harvard's introduction to computer science and the art of programming",
+                  "tags": ["free", "course", "university", "beginner", "computer-science"]
                 }
               ]
             },
