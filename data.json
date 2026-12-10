@@ -89,6 +89,12 @@
                   "url": "https://cs50.harvard.edu/x/",
                   "description": "Harvard's introduction to computer science and the art of programming",
                   "tags": ["free", "course", "university", "beginner", "computer-science"]
+                },
+                {
+                  "label": "The Odin Project",
+                  "url": "https://www.theodinproject.com/",
+                  "description": "Free full-stack curriculum with hands-on projects and community support",
+                  "tags": ["free", "course", "full-stack", "beginner", "open-source"]
                 }
               ]
             },
