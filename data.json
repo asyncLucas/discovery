@@ -1411,6 +1411,23 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Media & Entertainment",
+      "description": "Streaming, TV, and other media resources.",
+      "children": [
+        {
+          "name": "IPTV",
+          "links": [
+            {
+              "label": "IPTV-org Playlist",
+              "url": "https://iptv-org.github.io/iptv/index.m3u",
+              "description": "Open-source M3U playlist of publicly available TV channels worldwide; open it in VLC or any IPTV player",
+              "tags": ["tv", "streaming", "iptv", "open source", "free"]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
