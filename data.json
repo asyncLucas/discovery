@@ -657,6 +657,30 @@
               "url": "https://github.com/WebDevSimplified/JWT-Authentication",
               "description": "JWT implementation tutorial",
               "tags": ["security", "tutorial", "open source", "backend", "javascript"]
+            },
+            {
+              "label": "OAuth 2.0 Simplified",
+              "url": "https://www.oauth.com/",
+              "description": "Complete guide to OAuth 2.0 by Aaron Parecki, covering flows, tokens, and best practices",
+              "tags": ["security", "oauth", "tutorial", "reference"]
+            },
+            {
+              "label": "Microsoft Entra ID Documentation",
+              "url": "https://learn.microsoft.com/en-us/entra/identity/",
+              "description": "Official documentation for Microsoft Entra ID (formerly Azure AD) identity and access management",
+              "tags": ["security", "identity", "microsoft", "enterprise", "documentation"]
+            },
+            {
+              "label": "passkeys.dev",
+              "url": "https://passkeys.dev/",
+              "description": "Developer resource for implementing passkeys with guides, demos, and device support tables",
+              "tags": ["security", "passkey", "webauthn", "passwordless", "tutorial"]
+            },
+            {
+              "label": "Bitwarden",
+              "url": "https://bitwarden.com/",
+              "description": "Open source password manager for individuals and teams with self-hosting support",
+              "tags": ["security", "password manager", "open source", "tool"]
             }
           ]
         }
