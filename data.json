@@ -1191,6 +1191,132 @@
               "url": "https://github.com/career-ops-hq/career-ops",
               "description": "Open-source AI job search agent that scores jobs against your CV, tailors resumes, and preps interviews",
               "tags": ["jobs", "ai", "open source", "free", "interview", "resume"]
+            },
+            {
+              "label": "DevITjobs.nl",
+              "url": "https://devitjobs.nl/",
+              "description": "Developer and IT job board for the Netherlands with salary ranges",
+              "tags": ["jobs", "free", "netherlands", "europe"]
+            },
+            {
+              "label": "NewJob.tech",
+              "url": "https://newjob.tech/",
+              "description": "Tech job board for the Netherlands",
+              "tags": ["jobs", "free", "netherlands", "europe"]
+            },
+            {
+              "label": "GermanTechJobs",
+              "url": "https://germantechjobs.de/",
+              "description": "Developer and IT job board for Germany with transparent salaries",
+              "tags": ["jobs", "free", "germany", "europe"]
+            },
+            {
+              "label": "DEVjobs.de",
+              "url": "https://devjobs.de/",
+              "description": "Software developer job board for Germany",
+              "tags": ["jobs", "free", "germany", "europe"]
+            },
+            {
+              "label": "YourEnglishJob",
+              "url": "https://yourenglishjob.com/",
+              "description": "English-speaking jobs in Germany",
+              "tags": ["jobs", "free", "germany", "europe"]
+            },
+            {
+              "label": "Talent.io",
+              "url": "https://www.talent.io/",
+              "description": "Tech recruiting platform where companies apply to developers (France and Europe)",
+              "tags": ["jobs", "free", "france", "europe"]
+            },
+            {
+              "label": "ChooseYourBoss",
+              "url": "https://www.chooseyourboss.com/",
+              "description": "Tech and IT job platform for France",
+              "tags": ["jobs", "free", "france", "europe"]
+            },
+            {
+              "label": "HelloWork",
+              "url": "https://www.hellowork.com/",
+              "description": "General French job board with many tech listings",
+              "tags": ["jobs", "free", "france", "europe"]
+            },
+            {
+              "label": "Job-Room",
+              "url": "https://www.job-room.ch/",
+              "description": "Switzerland's official public job portal",
+              "tags": ["jobs", "free", "switzerland", "europe"]
+            },
+            {
+              "label": "ICTcareer",
+              "url": "https://www.ictcareer.ch/",
+              "description": "ICT and tech job board for Switzerland",
+              "tags": ["jobs", "free", "switzerland", "europe"]
+            },
+            {
+              "label": "Darwin Recruitment",
+              "url": "https://www.darwinrecruitment.com/",
+              "description": "Tech recruitment agency with roles in Switzerland and Europe",
+              "tags": ["jobs", "free", "switzerland", "europe"]
+            },
+            {
+              "label": "WeAreDevelopers Jobs",
+              "url": "https://www.wearedevelopers.com/en/jobs",
+              "description": "Developer job board across Europe",
+              "tags": ["jobs", "free", "europe"]
+            },
+            {
+              "label": "Welcome to the Jungle (Otta)",
+              "url": "https://app.welcometothejungle.com/",
+              "description": "Startup and tech job platform across Europe (formerly Otta)",
+              "tags": ["jobs", "free", "europe"]
+            },
+            {
+              "label": "Landing.jobs",
+              "url": "https://landing.jobs/",
+              "description": "Tech job marketplace across Europe, with relocation roles",
+              "tags": ["jobs", "free", "europe"]
+            },
+            {
+              "label": "Honeypot",
+              "url": "https://www.honeypot.io/",
+              "description": "Developer job platform where companies apply to you (Europe)",
+              "tags": ["jobs", "free", "europe"]
+            },
+            {
+              "label": "Demando",
+              "url": "https://demando.se/",
+              "description": "Tech recruiting platform for Sweden",
+              "tags": ["jobs", "free", "sweden", "europe"]
+            },
+            {
+              "label": "Get on Board",
+              "url": "https://www.getonbrd.com/",
+              "description": "Tech job board for Spain and Latin America",
+              "tags": ["jobs", "free", "spain", "europe"]
+            },
+            {
+              "label": "Tecnoempleo",
+              "url": "https://www.tecnoempleo.com/",
+              "description": "IT and tech job board for Spain",
+              "tags": ["jobs", "free", "spain", "europe"]
+            },
+            {
+              "label": "HexJobs",
+              "url": "https://www.hexjobs.com/",
+              "description": "Tech job board for Poland",
+              "tags": ["jobs", "free", "poland", "europe"]
+            },
+            {
+              "label": "Solid.Jobs",
+              "url": "https://solid.jobs/",
+              "description": "Polish IT job board with mandatory salary ranges",
+              "tags": ["jobs", "free", "poland", "europe"]
+            },
+            {
+              "label": "Hello HR",
+              "url": "https://hellohr.pl/",
+              "description": "Job board for Poland",
+              "tags": ["jobs", "free", "poland", "europe"]
             }
           ]
         }
