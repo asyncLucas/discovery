@@ -617,6 +617,12 @@
               "url": "https://pwn.college/",
               "description": "Hands-on cybersecurity education platform with belt-based progression from Arizona State University",
               "tags": ["security", "free", "interactive", "beginner", "course", "hacking"]
+            },
+            {
+              "label": "CS50's Introduction to Cybersecurity",
+              "url": "https://cs50.harvard.edu/cybersecurity/",
+              "description": "Harvard's free intro course on securing accounts, data, systems, and software against today's threats",
+              "tags": ["security", "free", "course", "beginner", "harvard"]
             }
           ]
         },
