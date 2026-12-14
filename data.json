@@ -724,6 +724,12 @@
               "tags": ["ai", "ml", "self-hosted", "open source", "free"]
             },
             {
+              "label": "Magnitude",
+              "url": "https://github.com/magnitudedev/magnitude",
+              "description": "Open-source local inference engine for running AI models on your own hardware, built for agents",
+              "tags": ["ai", "ml", "self-hosted", "open source", "free"]
+            },
+            {
               "label": "LockedIn AI",
               "url": "https://www.lockedinai.com/",
               "description": "AI-powered career platform",
