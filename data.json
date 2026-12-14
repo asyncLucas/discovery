@@ -530,6 +530,12 @@
               "tags": ["hosting", "free", "cdn", "frontend", "serverless"]
             },
             {
+              "label": "Cloudflare Workers",
+              "url": "https://workers.cloudflare.com/",
+              "description": "Serverless functions and static assets on Cloudflare's edge; free tier with 100k requests/day",
+              "tags": ["free", "serverless", "hosting", "cloud", "tool"]
+            },
+            {
               "label": "Vercel",
               "url": "https://vercel.com/",
               "description": "Deploy frontend frameworks and static sites with zero config",
@@ -588,6 +594,71 @@
               "url": "https://caprover.com/",
               "description": "Free and open-source PaaS for deploying apps with Docker",
               "tags": ["hosting", "free", "self-hosted", "open source", "docker"]
+            }
+          ]
+        },
+        {
+          "name": "VPS & Cloud Servers",
+          "links": [
+            {
+              "label": "Oracle Cloud Free Tier",
+              "url": "https://www.oracle.com/cloud/free/",
+              "description": "Always Free Arm VMs (Ampere) plus storage; most generous free VPS, but idle instances can be reclaimed",
+              "tags": ["vps", "cloud", "free", "self-hosted"]
+            },
+            {
+              "label": "Google Cloud Free Tier",
+              "url": "https://cloud.google.com/free",
+              "description": "Always Free e2-micro VM in select US regions, plus $300 trial credit",
+              "tags": ["vps", "cloud", "free"]
+            },
+            {
+              "label": "AWS Free Tier",
+              "url": "https://aws.amazon.com/free/",
+              "description": "Free credits and trial usage for EC2 and Lightsail instances",
+              "tags": ["vps", "cloud", "free", "aws"]
+            },
+            {
+              "label": "Hetzner Cloud",
+              "url": "https://www.hetzner.com/cloud/",
+              "description": "Top-value European VPS with hourly billing, from about €4/month",
+              "tags": ["vps", "cloud", "paid", "cheap"]
+            },
+            {
+              "label": "Contabo",
+              "url": "https://contabo.com/en/vps/",
+              "description": "Very cheap VPS with lots of RAM and storage per euro; slower than premium providers",
+              "tags": ["vps", "cloud", "paid", "cheap"]
+            },
+            {
+              "label": "Netcup",
+              "url": "https://www.netcup.com/en/server/vps",
+              "description": "German VPS and root servers with strong price-to-performance",
+              "tags": ["vps", "cloud", "paid", "cheap"]
+            },
+            {
+              "label": "RackNerd",
+              "url": "https://www.racknerd.com/",
+              "description": "Budget VPS known for annual promo deals from about $11–$30/year",
+              "tags": ["vps", "cloud", "paid", "cheap"]
+            },
+            {
+              "label": "OVHcloud VPS",
+              "url": "https://www.ovhcloud.com/en/vps/",
+              "description": "Low-cost VPS with unmetered traffic and DDoS protection",
+              "tags": ["vps", "cloud", "paid", "cheap"]
+            },
+            {
+              "label": "Vultr",
+              "url": "https://www.vultr.com/",
+              "description": "Developer-friendly cloud VPS in many regions, hourly billing",
+              "tags": ["vps", "cloud", "paid"]
+            },
+            {
+              "label": "DigitalOcean",
+              "url": "https://www.digitalocean.com/",
+              "description": "Simple Droplet VPS with great docs and tutorials, from $4/month",
+              "tags": ["vps", "cloud", "paid", "beginner"]
             }
           ]
         }
