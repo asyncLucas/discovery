@@ -1434,6 +1434,12 @@
               "url": "https://nod.n8n.io/",
               "description": "n8n Labs' open-source local personal AI agent (research preview) that can build, test, and run n8n workflows",
               "tags": ["ai", "automation", "agents", "open source", "tool"]
+            },
+            {
+              "label": "Freefall",
+              "url": "https://github.com/walidboulanouar/freefall",
+              "description": "Open-source voice and screen agent for macOS: say what you want and it clicks for you; works with OpenAI, Anthropic, Gemini, OpenRouter, or local models",
+              "tags": ["ai", "automation", "agents", "open source", "free", "macos"]
             }
           ]
         },
