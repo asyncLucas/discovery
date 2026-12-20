@@ -124,6 +124,12 @@
                   "url": "https://github.com/rust-lang/rustlings",
                   "description": "Rust language exercises",
                   "tags": ["free", "rust", "beginner", "open source", "interactive"]
+                },
+                {
+                  "label": "Microsoft Learn: Python Fundamentals",
+                  "url": "https://learn.microsoft.com/en-us/training/paths/get-started-with-python-fundamentals",
+                  "description": "Free Microsoft Learn path introducing Python (profile badges/trophies, no completion certificate)",
+                  "tags": ["free", "python", "beginner", "course", "microsoft"]
                 }
               ]
             },
@@ -912,6 +918,47 @@
               "url": "https://www.ev.org.br/cursos/fluencia",
               "description": "Free 4-hour AI course in Portuguese, with a certificate for scoring 70% on the final assessment",
               "tags": ["ai", "free", "course", "beginner", "portuguese"]
+            },
+            {
+              "label": "AWS: Foundations of Prompt Engineering",
+              "url": "https://skillbuilder.aws/learn/VF6H4SZ1BU/foundations-of-prompt-engineering/7U8XFUVXDT",
+              "description": "Free 4-hour AWS Skill Builder course on prompt engineering techniques (completion recognition, not a formal certification)",
+              "tags": ["ai", "free", "course", "prompt engineering", "aws"]
+            }
+          ]
+        },
+        {
+          "name": "Data Courses & Certifications",
+          "links": [
+            {
+              "label": "IBM: Data Analysis with Python",
+              "url": "https://www.coursera.org/learn/data-analysis-with-python",
+              "description": "IBM course on Coursera covering pandas, NumPy, and scikit-learn for data analysis; certificate requires a paid upgrade",
+              "tags": ["data science", "python", "course", "beginner", "paid"]
+            },
+            {
+              "label": "DataCamp: Associate Data Engineer in SQL",
+              "url": "https://www.datacamp.com/tracks/associate-data-engineer-in-sql",
+              "description": "30-hour entry-level data engineering track in SQL; certification included with Premium, only first lessons free",
+              "tags": ["data engineering", "sql", "course", "certification", "paid"]
+            },
+            {
+              "label": "DataCamp: Data Engineer in Python",
+              "url": "https://www.datacamp.com/tracks/data-engineer-in-python",
+              "description": "Data engineering career track in Python; full access and certification require a subscription",
+              "tags": ["data engineering", "python", "course", "certification", "paid"]
+            },
+            {
+              "label": "IBM: SQL and Relational Databases 101",
+              "url": "https://cognitiveclass.ai/courses/learn-sql-relational-databases",
+              "description": "Free IBM Cognitive Class course on SQL and relational databases, with a completion certificate",
+              "tags": ["sql", "database", "free", "course", "beginner", "certification"]
+            },
+            {
+              "label": "Cisco: Introduction to Data Science",
+              "url": "https://www.netacad.com/courses/introduction-data-science",
+              "description": "Free 6-hour beginner course from Cisco Networking Academy, with a digital badge",
+              "tags": ["data science", "free", "course", "beginner", "certification"]
             }
           ]
         },
@@ -1400,6 +1447,23 @@
               "url": "https://hellohr.pl/",
               "description": "Job board for Poland",
               "tags": ["jobs", "free", "poland", "europe"]
+            }
+          ]
+        },
+        {
+          "name": "Job Simulations",
+          "links": [
+            {
+              "label": "Deloitte: Data Analytics Job Simulation",
+              "url": "https://www.theforage.com/simulations/deloitte-au/data-analytics-s5zy",
+              "description": "Free 1–2 hour Forage virtual work experience in data analytics, with a completion certificate",
+              "tags": ["free", "data science", "jobs", "practice", "certification"]
+            },
+            {
+              "label": "Siemens Mobility: Operations & Industrial Engineering",
+              "url": "https://www.theforage.com/simulations/siemens-mobility/operations-industrial-engineering-xh22",
+              "description": "Free 2–3 hour Forage job simulation in operations and industrial engineering, with a completion certificate",
+              "tags": ["free", "engineering", "jobs", "practice", "certification"]
             }
           ]
         }
