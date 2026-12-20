@@ -389,6 +389,35 @@
           ]
         },
         {
+          "name": "Finance & Investing",
+          "links": [
+            {
+              "label": "Yale: Financial Markets",
+              "url": "https://online.yale.edu/courses/financial-markets",
+              "description": "Robert Shiller's Yale course on financial markets; free to audit with Portuguese subtitles, Coursera certificate is paid",
+              "tags": ["finance", "course", "free", "beginner", "certification"]
+            },
+            {
+              "label": "B3 Educação: Comece por aqui para investir",
+              "url": "https://edu.b3.com.br/w/comece-por-aqui-para-investir-curso",
+              "description": "Free beginner investing course from Brazil's stock exchange, with a participation certificate",
+              "tags": ["finance", "investing", "free", "course", "portuguese", "certification"]
+            },
+            {
+              "label": "B3 Educação: Course Catalog",
+              "url": "https://edu.b3.com.br/educacao-financeira/cursos?delta=20",
+              "description": "Full catalog of free B3 financial education courses, many with certificates",
+              "tags": ["finance", "investing", "free", "course", "portuguese"]
+            },
+            {
+              "label": "CFI: Careers in Finance",
+              "url": "https://corporatefinanceinstitute.com/course/careers-in-finance/",
+              "description": "Free ~1.5h Corporate Finance Institute course on finance career paths; certificates usually need a paid membership",
+              "tags": ["finance", "free", "course", "beginner", "jobs"]
+            }
+          ]
+        },
+        {
           "name": "Libraries",
           "links": [
             {
@@ -1464,6 +1493,42 @@
               "url": "https://www.theforage.com/simulations/siemens-mobility/operations-industrial-engineering-xh22",
               "description": "Free 2–3 hour Forage job simulation in operations and industrial engineering, with a completion certificate",
               "tags": ["free", "engineering", "jobs", "practice", "certification"]
+            },
+            {
+              "label": "J.P. Morgan: Investment Banking",
+              "url": "https://www.theforage.com/simulations/jpmorgan/investment-banking-hkyd",
+              "description": "Free 3–4 hour Forage investment banking job simulation, with a completion certificate",
+              "tags": ["free", "finance", "jobs", "practice", "certification"]
+            },
+            {
+              "label": "Citi: Investment Banking",
+              "url": "https://www.theforage.com/simulations/citi/citiapacinvestmentbanking-Di",
+              "description": "Free 2–3 hour Forage investment banking job simulation, with a completion certificate",
+              "tags": ["free", "finance", "jobs", "practice", "certification"]
+            },
+            {
+              "label": "Citi: Markets Quantitative Analysis",
+              "url": "https://www.theforage.com/simulations/citi/global-quantitative-analysis-analyst-6b4m",
+              "description": "Free 3–4 hour Forage simulation on markets and quantitative analysis, with a completion certificate",
+              "tags": ["free", "finance", "jobs", "practice", "certification"]
+            },
+            {
+              "label": "KPMG: Career Catalyst – Audit",
+              "url": "https://www.theforage.com/simulations/kpmg-us/audit-gsyv",
+              "description": "Free 3–4 hour Forage audit job simulation, with a completion certificate",
+              "tags": ["free", "finance", "jobs", "practice", "certification"]
+            },
+            {
+              "label": "EY: Financial Accounting Advisory Services",
+              "url": "https://www.theforage.com/simulations/ey/financial-accounting-advisory-services-ocor",
+              "description": "Free 6–7 hour Forage accounting and finance simulation (FAAS), with a completion certificate",
+              "tags": ["free", "finance", "jobs", "practice", "certification"]
+            },
+            {
+              "label": "EY: Audit",
+              "url": "https://www.theforage.com/simulations/ey/audit-k5kl",
+              "description": "Free Forage audit job simulation from EY, with a completion certificate",
+              "tags": ["free", "finance", "jobs", "practice", "certification"]
             }
           ]
         }
