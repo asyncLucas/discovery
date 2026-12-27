@@ -1194,6 +1194,12 @@
               "tags": ["free", "design", "images", "portuguese"]
             },
             {
+              "label": "Mixkit Free Stock Video",
+              "url": "https://mixkit.co/free-stock-video/",
+              "description": "Free HD and 4K stock video clips for commercial and personal projects, no attribution required",
+              "tags": ["free", "design", "video", "stock footage"]
+            },
+            {
               "label": "unDraw",
               "url": "https://undraw.co/",
               "description": "Open-source illustrations with customizable colors",
